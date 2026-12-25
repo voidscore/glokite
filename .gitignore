@@ -1,0 +1,6 @@
+build
+misc
+external/glfw
+external/glm
+.vscode
+*.txt.user
